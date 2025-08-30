@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/question"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:text="Quelle est  la capitale de la france ?"
+        android:textSize="40sp"
+        android:gravity="center"
+        android:background="@color/blue"
+        android:textColor="@color/white"
+        />
+
+    <TextView
+        android:id="@+id/reponse"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:text="paris"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:background="#0080ff"
+        android:textColor="@color/white"
+        android:visibility="invisible"
+        />
+
+
+</RelativeLayout>
