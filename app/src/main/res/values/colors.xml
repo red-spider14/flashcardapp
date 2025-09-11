@@ -4,4 +4,9 @@
     <color name="white">#FFFFFFFF</color>
     <color name="red">#ff0000</color>
     <color name="blue">#0000ff</color>
+    <color name="background">#C8FAFA</color>
+    <color name="Question_color">#57F7F7</color>
+    <color name ="Answer_color">#0CF7DA</color>
+    <color name="option_color">#60FCE8</color>
+   <color name="Good_Answer_Color">#07EB40</color>
 </resources>

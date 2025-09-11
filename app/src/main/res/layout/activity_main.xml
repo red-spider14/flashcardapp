@@ -5,28 +5,97 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
+    android:background="@color/background"
+    android:paddingTop="30dp"
+    android:paddingRight="15dp"
+    android:paddingLeft="15dp"
+    android:paddingBottom="40dp"
+    >
 
     <TextView
         android:id="@+id/question"
         android:layout_width="match_parent"
         android:layout_height="200dp"
-        android:text="Quelle est  la capitale de la france ?"
+        android:text="@string/Question_text"
         android:textSize="40sp"
         android:gravity="center"
-        android:background="@color/blue"
+        android:background="@drawable/question_background"
         android:textColor="@color/white"
+
         />
 
     <TextView
-        android:id="@+id/reponse"
+        android:id="@+id/Answer"
         android:layout_width="match_parent"
         android:layout_height="200dp"
-        android:text="paris"
-        android:textAlignment="center"
+        android:text="@string/Answer_text"
+        android:gravity="center"
         android:textSize="40sp"
-        android:background="#0080ff"
+        android:background="@drawable/answer_background"
         android:textColor="@color/white"
+        android:visibility="gone"
+
+        />
+    <TextView
+        android:id="@+id/option1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Answer_text"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:background="@drawable/option_background"
+        android:textColor="@color/white"
+        android:layout_above="@id/option2"
+        android:layout_marginBottom="30dp"
+        android:visibility="gone"
+
+        />
+    <TextView
+        android:id="@+id/option2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Option1_text"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:background="@drawable/option_background"
+        android:textColor="@color/white"
+        android:layout_above="@id/option3"
+        android:layout_marginBottom="30dp"
+        android:visibility="gone"
+
+        />
+    <TextView
+        android:id="@+id/option3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/Option2_text"
+        android:gravity="center"
+        android:textSize="40sp"
+        android:background="@drawable/option_background"
+        android:textColor="@color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="115dp"
+        android:visibility="gone"
+
+        />
+    <ImageView
+        android:id="@+id/voir"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentBottom="true"
+        android:src="@drawable/bouton_visible"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="50dp"
+        />
+    <ImageView
+        android:id="@+id/cacher"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_alignParentBottom="true"
+        android:src="@drawable/bouton_invisible"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="50dp"
         android:visibility="invisible"
         />
 

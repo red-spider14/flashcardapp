@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">flashcardapp</string>
+    <string name="Question_text">Quelle est  la capitale de la france ?</string>
+    <string name="Answer_text">Paris</string>
+    <string name="Option1_text">Port-au-Prince</string>
+    <string name="Option2_text">Brazillia</string>
 </resources>
