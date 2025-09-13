@@ -6,6 +6,7 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.RelativeLayout
 import android.widget.TextView
+import android.content.Intent
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -21,6 +22,8 @@ class MainActivity : AppCompatActivity() {
         val voirImageView = findViewById<ImageView>(R.id.voir)
         val cacherImageView = findViewById<ImageView>(R.id.cacher)
         val fond = findViewById<RelativeLayout>(R.id.main)
+        val buttonAddQuestion = findViewById<ImageView>(R.id.add)
+
 
         // Quand on clique sur la question
         questionTextView.setOnClickListener {
@@ -77,6 +80,15 @@ class MainActivity : AppCompatActivity() {
             option2TextView.setBackgroundDrawable(getResources().getDrawable(R.drawable.option_background))
             option3TextView.setBackgroundDrawable(getResources().getDrawable(R.drawable.option_background))
 
+        }
+
+
+            fun launchcomposeView() {
+                val i = Intent (this, AddQuestion::class.java)
+                startActivity(i)
+            }
+        buttonAddQuestion.setOnClickListener {
+            launchcomposeView()
         }
     }
 }
